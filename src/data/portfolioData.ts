@@ -7,7 +7,9 @@
  * a sekce AI v mé praxi.
  * ============================================================================
  */
-
+const ASSET_BASE = import.meta.env.BASE_URL.endsWith('/')
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
 export type ProjectCategory = 'all' | 'econometrics' | 'valuation' | 'risk';
 
 export interface ProjectPdfPreview {
@@ -99,7 +101,7 @@ export const PROFILE = {
   heroHeadline: 'Převádím finanční data v jasná rozhodnutí a ověřené modely.',
   heroDescription:
     'Absolvent oboru Finance na VŠB-TUO s praxí datového analytika v R a zkušeností finančního poradce pro více než 100 klientů. Pomocí Excelu, Pythonu a kriticky ověřených AI postupů měním rozsáhlé datasety a výkazy v přesné analýzy, které šetří čas vedení.',
-  portraitUrl: '/assets/aistudio/Foto__ivotopis_038747cd.jpg',
+  portraitUrl: `${ASSET_BASE}assets/aistudio/Foto__ivotopis_038747cd.jpg`,
   portraitAlt: 'Ing. Jan Knop-Kostka, Junior Financial & Risk Analyst',
   email: 'jan.knop-kostka@seznam.cz',
   linkedinUrl: 'https://www.linkedin.com/in/jan-knop-kostka-42b8ba34a/',
@@ -211,7 +213,7 @@ export const PROJECTS: UniversityProject[] = [
       'Bootstrapping & Q-Q analýza',
     ],
     visualType: 'var-sensitivity',
-    externalPdfUrl: '/assets/aistudio/Diplomov__pr_ce_a11a5d5a.pdf',
+    externalPdfUrl: `${ASSET_BASE}assets/aistudio/Diplomov__pr_ce_a11a5d5a.pdf`,
     pdfButtonLabel: 'Otevřít celou studii (PDF · 52 stran)',
     pdfPreview: {
       subtitle: 'Diplomová práce — Ekonomická fakulta VŠB-TUO, Katedra financí (Bc. Jan Knop-Kostka, 2026)',
@@ -329,7 +331,7 @@ export const PROJECTS: UniversityProject[] = [
     secondaryMetricLabel: 'Bez autokorelace · Jarque-Bera p = 0,589 (normalita splněna)',
     tools: ['Python (pandas, statsmodels)', 'matplotlib & seaborn', 'OLS regrese', 'ACF & Diagnostika', 'AI-assisted'],
     visualType: 'econometrics-real-estate',
-    externalPdfUrl: '/assets/aistudio/Projekt_v_pythonu_3740aa9e.pdf',
+    externalPdfUrl: `${ASSET_BASE}assets/aistudio/Projekt_v_pythonu_3740aa9e.pdf`,
     pdfButtonLabel: 'Otevřít celou studii (PDF · 34 stran)',
     pdfPreview: {
       subtitle: 'Applied Quantitative Finance in Python — Ekonomická fakulta VŠB-TUO (Bc. Jan Knop-Kostka)',
